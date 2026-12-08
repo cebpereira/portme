@@ -282,7 +282,7 @@ export const en: Content = {
             url: 'fizanota.com.br',
             title: 'Landing page',
             description:
-              'The front door of the product. It explains what Fiz a Nota does, how to get started and what the plans are. Built with React Router 7, separate from the app.',
+              'The front door of the product. It explains how Fiz a Nota works, who it is for, what it does and what the plans are. Built with React Router 7, separate from the app.',
           },
           {
             src: '/projects/fizanota-resumo-ia.webp',
