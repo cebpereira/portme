@@ -91,8 +91,8 @@ export const pt: Content = {
         id: 'own',
         question: 'Você tem algum projeto próprio?',
         answer:
-          'Tenho o Fiz a Nota, um micro SaaS de emissão de nota fiscal de serviço para MEI e pequenas empresas. O app e a landing page já estão no ar, em beta, e eu construí tudo sozinho, da API ao deploy.',
-        link: { href: '#projects', label: 'Ver o Fiz a Nota' },
+          'Tenho dois, ambos em beta e construídos sozinho, da API ao deploy. O Fiz a Nota é um micro SaaS de emissão de nota fiscal de serviço para MEI e pequenas empresas, com o app e a landing page no ar. O Feito e Pago é um sistema de gestão para pequenos negócios de serviço, em que o cliente aprova o orçamento pelo celular e a aprovação vira agenda, ordem de serviço e venda.',
+        link: { href: '#projects', label: 'Ver os projetos' },
       },
       {
         id: 'resume',
@@ -304,6 +304,42 @@ export const pt: Content = {
             title: 'Lista de notas',
             description:
               'Todas as notas da empresa, cada uma com a sua situação (autorizada, não autorizada, cancelada ou substituída), com filtro por cliente e período.',
+          },
+        ],
+      },
+      {
+        name: 'Feito e Pago',
+        summary:
+          'Meu segundo SaaS, em beta: um sistema de gestão para pequenos negócios de serviço, de vidraçarias a assistências técnicas. O cliente aprova o orçamento pelo celular, num portal próprio, e a aprovação vira agenda, ordem de serviço e venda, com estoque e financeiro integrados. São quatro frontends (sistema da empresa, portal do cliente, painel administrativo e site) sobre uma API multiempresa, com permissões por papel, assinatura recorrente pela AbacatePay, verificação em duas etapas e auditoria de cada ação com os dados sensíveis mascarados. Cada tela é testada de ponta a ponta no computador e no celular. Roda na AWS, em EC2 atrás do Caddy, com backup diário no S3 e e-mail pelo SES.',
+        stack: ['Laravel 13', 'PHP 8.5', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Playwright', 'Docker', 'Caddy', 'AWS EC2', 'AWS S3', 'AWS SES'],
+        liveUrl: 'https://feitoepago.com.br',
+        images: [
+          {
+            src: '/projects/feitoepago-aprovacao.webp',
+            url: 'portal.feitoepago.com.br',
+            title: 'O cliente aprova pelo celular',
+            description:
+              'O orçamento chega por e-mail com um link para o portal do cliente, que entra com um código de acesso, sem senha. Ele vê itens, prazo e validade e aprova ou recusa ali mesmo.',
+          },
+          {
+            src: '/projects/feitoepago-orcamentos.webp',
+            url: 'app.feitoepago.com.br/dashboard/orcamentos',
+            title: 'Orçamentos em quadro',
+            description:
+              'Um quadro por situação, com arrastar e soltar. A mudança de status trava a linha no banco antes de validar a transição, e a aprovação vira ordem de serviço e venda.',
+          },
+          {
+            src: '/projects/feitoepago-inicio.webp',
+            url: 'app.feitoepago.com.br/dashboard',
+            title: 'Início com o mês do negócio',
+            description:
+              'Vendido, recebido e pago nos últimos 12 meses e a conversão dos orçamentos, calculados a partir das vendas e do financeiro realizado.',
+          },
+          {
+            src: '/projects/feitoepago-site.webp',
+            url: 'feitoepago.com.br',
+            title: 'Site do produto',
+            description: 'Landing com os ramos atendidos, preços vindos da API e o teste grátis de 14 dias, que cria a conta da empresa na hora.',
           },
         ],
       },
