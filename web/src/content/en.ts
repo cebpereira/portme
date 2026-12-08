@@ -91,8 +91,8 @@ export const en: Content = {
         id: 'own',
         question: 'Do you have a project of your own?',
         answer:
-          'Yes, Fiz a Nota, a micro SaaS that issues service invoices for Brazilian sole proprietors and small businesses. The app and the landing page are live in beta, and I built all of it myself, from the API to the deploy.',
-        link: { href: '#projects', label: 'See Fiz a Nota' },
+          'Yes, two, both in beta and built all by myself, from the API to the deploy. Fiz a Nota is a micro SaaS that issues service invoices for Brazilian sole proprietors and small businesses, with the app and the landing page live. Feito e Pago is a management system for small service businesses, where the customer approves the quote on their phone and the approval becomes a schedule, a service order and a sale.',
+        link: { href: '#projects', label: 'See the projects' },
       },
       {
         id: 'resume',
@@ -304,6 +304,42 @@ export const en: Content = {
             title: 'Invoice list',
             description:
               'Every invoice of the company, each with its status (authorized, refused, cancelled or replaced), filterable by client and period.',
+          },
+        ],
+      },
+      {
+        name: 'Feito e Pago',
+        summary:
+          'My second SaaS, in beta: a management system for small service businesses, from glass shops to repair services. The customer approves the quote on their phone, in a portal of their own, and the approval becomes a schedule, a service order and a sale, with inventory and finances built in. Four frontends (the company system, the customer portal, the admin panel and the website) on a multi-tenant API, with role-based permissions, recurring billing through AbacatePay, two-step verification and an audit trail of every action with sensitive data masked. Every screen is tested end to end on desktop and mobile. It runs on AWS, on EC2 behind Caddy, with daily backups to S3 and e-mail through SES.',
+        stack: ['Laravel 13', 'PHP 8.5', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Playwright', 'Docker', 'Caddy', 'AWS EC2', 'AWS S3', 'AWS SES'],
+        liveUrl: 'https://feitoepago.com.br',
+        images: [
+          {
+            src: '/projects/feitoepago-aprovacao.webp',
+            url: 'portal.feitoepago.com.br',
+            title: 'The customer approves on their phone',
+            description:
+              'The quote arrives by e-mail with a link to the customer portal, where they sign in with an access code, no password. They see items, deadline and validity and approve or decline right there.',
+          },
+          {
+            src: '/projects/feitoepago-orcamentos.webp',
+            url: 'app.feitoepago.com.br/dashboard/orcamentos',
+            title: 'Quotes on a board',
+            description:
+              'One column per status, with drag and drop. A status change locks the row in the database before validating the transition, and the approval becomes a service order and a sale.',
+          },
+          {
+            src: '/projects/feitoepago-inicio.webp',
+            url: 'app.feitoepago.com.br/dashboard',
+            title: 'Start page with the month of the business',
+            description:
+              'Sold, received and paid over the last 12 months and the quote conversion, computed from sales and settled finances.',
+          },
+          {
+            src: '/projects/feitoepago-site.webp',
+            url: 'feitoepago.com.br',
+            title: 'Product website',
+            description: 'Landing page with the business types served, prices from the API and the 14-day free trial, which creates the company account right away.',
           },
         ],
       },
