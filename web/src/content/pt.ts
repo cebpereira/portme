@@ -282,7 +282,7 @@ export const pt: Content = {
             url: 'fizanota.com.br',
             title: 'Landing page',
             description:
-              'A porta de entrada do produto. Explica o que o Fiz a Nota faz, como começar e quais são os planos. Feita em React Router 7, separada do app.',
+              'A porta de entrada do produto. Explica como o Fiz a Nota funciona, para quem é, o que faz e quais são os planos. Feita em React Router 7, separada do app.',
           },
           {
             src: '/projects/fizanota-resumo-ia.webp',
