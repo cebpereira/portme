@@ -2,8 +2,8 @@ import DotGrid from '@/components/DotGrid'
 import { useTheme } from '@/lib/theme'
 
 const COLORS = {
-  dark: { base: '#1f3846', active: '#3fb8c4' },
-  light: { base: '#c9d8de', active: '#0b7480' },
+  dark: { base: '#1c2630', active: '#10b981' },
+  light: { base: '#cfd8df', active: '#047857' },
 }
 
 export function Backdrop() {

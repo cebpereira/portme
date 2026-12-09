@@ -36,22 +36,26 @@ pessoa escolher.
 
 | Token | Escuro | Claro | Papel |
 | --- | --- | --- | --- |
-| `--background` | `#0f1c24` | `#edf2f4` | Fundo petróleo. |
-| `--foreground` | `#e6edf1` | `#0f1c24` | Texto. |
-| `--brand` | `#3fb8c4` | `#0b7480` | Ciano da marca: balão do visitante, links, empresas. |
-| `--warm` | `#f29e5c` | `#b5561a` | Manga. Acento raro: foco, ponto de posição atual. |
-| `--warm-block` | `#f29e5c` | `#f29e5c` | Manga sobre o bloco de contato, que é escuro nos dois temas. |
-| `--ok` | `#7bd389` | `#23824a` | Verde do status de disponibilidade. |
-| `--chip` | `#163a45` | `#d3e6ea` | Fundo dos tokens de stack. |
-| `--brand-block` | `#0b3a44` | `#0b3a44` | Fundo do bloco de contato. |
+| `--background` | `#0a0e13` | `#f5f7f6` | Fundo Terminal / Papel, da identidade Elandro. |
+| `--foreground` | `#e8edf2` | `#0a0e13` | Texto. |
+| `--brand` | `#10b981` | `#047857` | Verde Commit: balão do visitante, links, empresas. |
+| `--warm` | `#60a5fa` | `#2563eb` | Azul Cursor. Acento raro: foco, ponto de posição atual. |
+| `--warm-block` | `#60a5fa` | `#60a5fa` | Azul sobre o bloco de contato, que é escuro nos dois temas. |
+| `--ok` | `#34d399` | `#047857` | Verde do status de disponibilidade. |
+| `--chip` | `#13261f` | `#d5f0e4` | Fundo dos tokens de stack. |
+| `--brand-block` | `#1f2933` | `#1f2933` | Grafite, fundo do bloco de contato. |
+
+As cores e as fontes são as da Elandro Tecnologia (`~/identidade-visual`), as mesmas
+do site da empresa e da capa do LinkedIn. O logo da empresa não aparece aqui: a página é
+do Carlos, não da Elandro.
 
 O canto padrão é 10px. Balões de conversa usam 18px, com o canto do lado de quem fala
 quase reto.
 
 ## Tipografia
 
-- **Bricolage Grotesque** no display, com largura em 86% (`.font-display`).
-- **IBM Plex Sans** no texto corrido.
+- **Space Grotesk** Bold no display (`.font-display`).
+- **Inter** no texto corrido.
 - **IBM Plex Mono** só onde há dado: períodos, anos, tokens de stack.
 
 ## Movimento
@@ -63,7 +67,7 @@ dependem de `motion` ou de nada, sem gsap nem WebGL.
 | Onde | Componente | O que faz |
 | --- | --- | --- |
 | Fundo da página | `DotGrid` (`Backdrop.tsx`) | Grade de pontos fixa, que acende perto do cursor. Esmaece em direção ao canto inferior esquerdo. |
-| Topo | `ScrollProgress.tsx` | Barra fina, de ciano para manga, que mostra quanto da página já foi lida. |
+| Topo | `ScrollProgress.tsx` | Barra fina, de verde para azul, que mostra quanto da página já foi lida. |
 | Saudação | `BlurText` | Palavras entrando em foco uma a uma. |
 | Títulos de seção | `motion` | Repetem o gesto da saudação, uma vez, ao entrar na tela. |
 | Experiência | `motion` | Linha do tempo que se desenha conforme a rolagem; cada item desliza ao aparecer. |

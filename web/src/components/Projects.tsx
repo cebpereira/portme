@@ -17,7 +17,7 @@ export function Projects() {
           <li key={project.name}>
             <SpotlightCard
               theme={theme}
-              spotlightColor={theme === 'dark' ? '#3fb8c4' : '#0b7480'}
+              spotlightColor={theme === 'dark' ? '#10b981' : '#047857'}
               className="h-full"
               style={
                 {
