@@ -2,16 +2,16 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-@import "@fontsource-variable/bricolage-grotesque/standard.css";
-@import "@fontsource-variable/ibm-plex-sans";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/inter";
 @import "@fontsource/ibm-plex-mono/400.css";
 @import "@fontsource/ibm-plex-mono/500.css";
 
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-    --font-sans: 'IBM Plex Sans Variable', ui-sans-serif, system-ui, sans-serif;
-    --font-heading: 'Bricolage Grotesque Variable', 'IBM Plex Sans Variable', sans-serif;
+    --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+    --font-heading: 'Space Grotesk Variable', 'Inter Variable', sans-serif;
     --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
 
     --color-night: var(--night);
@@ -62,72 +62,72 @@
 }
 
 :root {
-    --night: #0f1c24;
-    --mist: #e6edf1;
-    --brand: #0b7480;
-    --brand-strong: #075560;
-    --warm: #b5561a;
-    --warm-block: #f29e5c;
-    --ok: #23824a;
-    --slate: #4e6170;
-    --chip: #d3e6ea;
-    --brand-block: #0b3a44;
+    --night: #0a0e13;
+    --mist: #e8edf2;
+    --brand: #047857;
+    --brand-strong: #065f46;
+    --warm: #2563eb;
+    --warm-block: #60a5fa;
+    --ok: #047857;
+    --slate: #52606d;
+    --chip: #d5f0e4;
+    --brand-block: #1f2933;
 
-    --background: #edf2f4;
+    --background: #f5f7f6;
     --foreground: var(--night);
-    --card: #f7fafb;
+    --card: #ffffff;
     --card-foreground: var(--night);
-    --popover: #f7fafb;
+    --popover: #ffffff;
     --popover-foreground: var(--night);
     --primary: var(--brand);
-    --primary-foreground: #f7fafb;
+    --primary-foreground: #ffffff;
     --secondary: var(--chip);
     --secondary-foreground: var(--brand-strong);
-    --muted: #e1e9ec;
+    --muted: #e9eeec;
     --muted-foreground: var(--slate);
     --accent: var(--chip);
     --accent-foreground: var(--brand-strong);
     --destructive: #a3341f;
-    --border: #d2dee3;
-    --input: #bfced5;
+    --border: #dce3ea;
+    --input: #c5d0d8;
     --ring: var(--warm);
     --radius: 10px;
 
     --sidebar: var(--background);
     --sidebar-foreground: var(--night);
     --sidebar-primary: var(--brand);
-    --sidebar-primary-foreground: #f7fafb;
+    --sidebar-primary-foreground: #ffffff;
     --sidebar-accent: var(--chip);
     --sidebar-accent-foreground: var(--brand-strong);
-    --sidebar-border: #d2dee3;
+    --sidebar-border: #dce3ea;
     --sidebar-ring: var(--warm);
 }
 
 .dark {
-    --brand: #3fb8c4;
-    --brand-strong: #8adbe2;
-    --warm: #f29e5c;
-    --ok: #7bd389;
-    --slate: #93a7b3;
-    --chip: #163a45;
+    --brand: #10b981;
+    --brand-strong: #6ee7b7;
+    --warm: #60a5fa;
+    --ok: #34d399;
+    --slate: #9aa5b1;
+    --chip: #13261f;
 
     --background: var(--night);
     --foreground: var(--mist);
-    --card: #142630;
+    --card: #10161d;
     --card-foreground: var(--mist);
-    --popover: #142630;
+    --popover: #10161d;
     --popover-foreground: var(--mist);
     --primary: var(--brand);
     --primary-foreground: var(--night);
     --secondary: var(--chip);
-    --secondary-foreground: #9fdde4;
-    --muted: #182e39;
+    --secondary-foreground: #a7f3d0;
+    --muted: #141b23;
     --muted-foreground: var(--slate);
     --accent: var(--chip);
-    --accent-foreground: #9fdde4;
+    --accent-foreground: #a7f3d0;
     --destructive: #e0745f;
-    --border: #213a47;
-    --input: #2a4655;
+    --border: #1f2933;
+    --input: #2a3642;
     --ring: var(--warm);
 
     --sidebar: var(--night);
@@ -135,8 +135,8 @@
     --sidebar-primary: var(--brand);
     --sidebar-primary-foreground: var(--night);
     --sidebar-accent: var(--chip);
-    --sidebar-accent-foreground: #9fdde4;
-    --sidebar-border: #213a47;
+    --sidebar-accent-foreground: #a7f3d0;
+    --sidebar-border: #1f2933;
     --sidebar-ring: var(--warm);
 }
 
@@ -164,7 +164,7 @@
 
     .font-display {
         font-family: var(--font-heading);
-        font-stretch: 86%;
+        font-weight: 700;
         letter-spacing: -0.02em;
     }
 
