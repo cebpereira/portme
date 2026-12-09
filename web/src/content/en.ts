@@ -274,7 +274,7 @@ export const en: Content = {
         name: 'Fiz a Nota',
         summary:
           'My micro SaaS, in beta, for issuing service invoices (NFS-e) for Brazilian sole proprietors and small businesses, integrated with the national issuing system. I built the API, the app and the landing page on my own, with A1 digital certificates, issuing, cancellation and replacement validated against the official environment, cash flow, subscriptions by PIX, card and bank slip, and a monthly summary written by AI, with the numbers calculated by the system and sensitive data masked. It runs on AWS, on EC2 instances inside its own VPC, with files on S3.',
-        stack: ['Laravel', 'PHP 8.4', 'PostgreSQL', 'React', 'TypeScript', 'Docker', 'AWS EC2', 'AWS VPC', 'AWS S3', 'Claude API'],
+        stack: ['PHP', 'Laravel', 'PostgreSQL', 'React', 'TypeScript', 'Docker', 'AWS EC2', 'AWS VPC', 'AWS S3', 'Claude API'],
         liveUrl: 'https://fizanota.com.br',
         images: [
           {
@@ -282,7 +282,7 @@ export const en: Content = {
             url: 'fizanota.com.br',
             title: 'Landing page',
             description:
-              'The front door of the product. It explains how Fiz a Nota works, who it is for, what it does and what the plans are. Built with React Router 7, separate from the app.',
+              'The front door of the product. It explains how Fiz a Nota works, who it is for, what it does and what the plans are. Built with React Router, separate from the app.',
           },
           {
             src: '/projects/fizanota-resumo-ia.webp',
@@ -311,7 +311,7 @@ export const en: Content = {
         name: 'Feito e Pago',
         summary:
           'My second SaaS, in beta: a management system for small service businesses, from glass shops to repair services. The customer approves the quote on their phone, in a portal of their own, and the approval becomes a schedule, a service order and a sale, with inventory and finances built in. Four frontends (the company system, the customer portal, the admin panel and the website) on a multi-tenant API, with role-based permissions, recurring billing through AbacatePay, two-step verification and an audit trail of every action with sensitive data masked. Every screen is tested end to end on desktop and mobile. It runs on AWS, on EC2 behind Caddy, with daily backups to S3 and e-mail through SES.',
-        stack: ['Laravel 13', 'PHP 8.5', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Playwright', 'Docker', 'Caddy', 'AWS EC2', 'AWS S3', 'AWS SES'],
+        stack: ['PHP', 'Laravel', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Playwright', 'Docker', 'Caddy', 'AWS EC2', 'AWS S3', 'AWS SES'],
         liveUrl: 'https://feitoepago.com.br',
         images: [
           {
