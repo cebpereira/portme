@@ -274,7 +274,7 @@ export const pt: Content = {
         name: 'Fiz a Nota',
         summary:
           'Meu micro SaaS, em beta, para emissão de nota fiscal de serviço (NFS-e) para MEI e pequenas empresas do Simples Nacional, integrada ao emissor nacional. Construí sozinho a API, o app e a landing page, com certificado digital A1, emissão, cancelamento e substituição validados no ambiente oficial, fluxo de caixa, assinatura por PIX, cartão e boleto e um resumo mensal escrito por IA, com os números calculados pelo sistema e os dados sensíveis mascarados. Roda na AWS, em instâncias EC2 numa VPC própria e com arquivos no S3.',
-        stack: ['Laravel', 'PHP 8.4', 'PostgreSQL', 'React', 'TypeScript', 'Docker', 'AWS EC2', 'AWS VPC', 'AWS S3', 'Claude API'],
+        stack: ['PHP', 'Laravel', 'PostgreSQL', 'React', 'TypeScript', 'Docker', 'AWS EC2', 'AWS VPC', 'AWS S3', 'Claude API'],
         liveUrl: 'https://fizanota.com.br',
         images: [
           {
@@ -282,7 +282,7 @@ export const pt: Content = {
             url: 'fizanota.com.br',
             title: 'Landing page',
             description:
-              'A porta de entrada do produto. Explica como o Fiz a Nota funciona, para quem é, o que faz e quais são os planos. Feita em React Router 7, separada do app.',
+              'A porta de entrada do produto. Explica como o Fiz a Nota funciona, para quem é, o que faz e quais são os planos. Feita em React Router, separada do app.',
           },
           {
             src: '/projects/fizanota-resumo-ia.webp',
@@ -311,7 +311,7 @@ export const pt: Content = {
         name: 'Feito e Pago',
         summary:
           'Meu segundo SaaS, em beta: um sistema de gestão para pequenos negócios de serviço, de vidraçarias a assistências técnicas. O cliente aprova o orçamento pelo celular, num portal próprio, e a aprovação vira agenda, ordem de serviço e venda, com estoque e financeiro integrados. São quatro frontends (sistema da empresa, portal do cliente, painel administrativo e site) sobre uma API multiempresa, com permissões por papel, assinatura recorrente pela AbacatePay, verificação em duas etapas e auditoria de cada ação com os dados sensíveis mascarados. Cada tela é testada de ponta a ponta no computador e no celular. Roda na AWS, em EC2 atrás do Caddy, com backup diário no S3 e e-mail pelo SES.',
-        stack: ['Laravel 13', 'PHP 8.5', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Playwright', 'Docker', 'Caddy', 'AWS EC2', 'AWS S3', 'AWS SES'],
+        stack: ['PHP', 'Laravel', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Playwright', 'Docker', 'Caddy', 'AWS EC2', 'AWS S3', 'AWS SES'],
         liveUrl: 'https://feitoepago.com.br',
         images: [
           {
