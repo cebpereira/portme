@@ -344,6 +344,29 @@ export const en: Content = {
         ],
       },
       {
+        name: 'Browmove',
+        summary:
+          'An open source native Linux app that moves bookmarks and history between Vivaldi, Brave, Chrome and Chromium profiles. You choose item by item, the source profile is only read, and the destination is backed up before each change so it can be restored later. It works without using the network, in Portuguese and English, with packages for Arch, Debian, Ubuntu and Fedora published by CI.',
+        stack: ['Python', 'GTK 4', 'libadwaita', 'SQLite', 'GitHub Actions'],
+        repoUrl: 'https://github.com/cebpereira/browmove',
+        images: [
+          {
+            src: '/projects/browmove-inicio-en.webp',
+            url: 'Browmove',
+            title: 'From one profile to another',
+            description:
+              'Source and destination side by side, in any direction between the four browsers. Nothing changes in the source profile, and the destination browser must be closed to receive the data.',
+          },
+          {
+            src: '/projects/browmove-historico-en.webp',
+            url: 'Browmove',
+            title: 'Choose item by item',
+            description:
+              'History is grouped by site, with search and a period filter. The footer adds up the bookmarks and visits that will go before you migrate.',
+          },
+        ],
+      },
+      {
         name: 'Layers',
         summary:
           'A Laravel package that generates repositories, interfaces and services for a layered architecture and registers the bindings on its own. In the fork I maintain, I upgraded it to Laravel 12 and PHP 8.2+, typed the stubs and added a command that scaffolds the layers for every model at once.',

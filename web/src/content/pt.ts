@@ -344,6 +344,29 @@ export const pt: Content = {
         ],
       },
       {
+        name: 'Browmove',
+        summary:
+          'Aplicativo nativo para Linux, open source, que leva favoritos e histórico entre perfis do Vivaldi, Brave, Chrome e Chromium. Dá para escolher item por item, o perfil de origem só é lido e o de destino ganha um backup antes de cada mudança, que pode ser restaurado depois. Funciona sem usar a rede, em português e inglês, com pacotes para Arch, Debian, Ubuntu e Fedora publicados pelo CI.',
+        stack: ['Python', 'GTK 4', 'libadwaita', 'SQLite', 'GitHub Actions'],
+        repoUrl: 'https://github.com/cebpereira/browmove',
+        images: [
+          {
+            src: '/projects/browmove-inicio-pt.webp',
+            url: 'Browmove',
+            title: 'De um perfil para outro',
+            description:
+              'Origem e destino lado a lado, em qualquer direção entre os quatro navegadores. Nada muda no perfil de origem, e o navegador de destino precisa estar fechado para receber.',
+          },
+          {
+            src: '/projects/browmove-historico-pt.webp',
+            url: 'Browmove',
+            title: 'Escolha item por item',
+            description:
+              'O histórico aparece agrupado por site, com busca e filtro de período. O rodapé soma os favoritos e as visitas que vão antes de migrar.',
+          },
+        ],
+      },
+      {
         name: 'Layers',
         summary:
           'Pacote Laravel que gera repositories, interfaces e services para arquitetura em camadas e registra os bindings sozinho. No fork que mantenho, atualizei para Laravel 12 e PHP 8.2+, tipei os stubs e criei um comando que monta as camadas de todos os models de uma vez.',
