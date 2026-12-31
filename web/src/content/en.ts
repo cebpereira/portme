@@ -3,13 +3,13 @@ import type { Content } from './types'
 export const en: Content = {
   meta: {
     htmlLang: 'en',
-    title: 'Carlos Elandro | Software developer',
+    title: 'Carlos Elandro | Full Stack Developer',
     description:
-      'Software developer focused on the back end, open to new opportunities. PHP, Laravel, React, PostgreSQL, Docker and AWS in production web systems, with AI in the development workflow.',
+      'Full stack developer focused on the back end, open to new opportunities. PHP, Laravel, React, PostgreSQL, Docker and AWS in production web systems, with AI in the development workflow.',
   },
   person: {
     name: 'Carlos Elandro Bastos Pereira',
-    role: 'Software developer',
+    role: 'Full stack developer',
     focus: 'Back-end focus',
     location: 'Jequié, Bahia, Brazil',
     email: 'c.elandro.bp@gmail.com',
@@ -34,7 +34,7 @@ export const en: Content = {
   },
   hero: {
     greeting: [
-      "Hi! I'm Carlos, a software developer.",
+      "Hi! I'm Carlos, a full stack developer.",
       'My strength is the back end with PHP and Laravel, but I take care of the whole path, from the React interface to the deploy on AWS. Pick a question below or scroll down to see everything.',
     ],
     status: 'Open to new opportunities',
@@ -78,7 +78,7 @@ export const en: Content = {
         id: 'study',
         question: 'What is your education?',
         answer:
-          'I am studying for a bachelor’s degree in Information Systems at UESB. Portuguese is my native language and my English is basic.',
+          'I am studying for a bachelor’s degree in Information Systems at UESB, expected to finish in June 2027. Portuguese is my native language and my English is basic.',
         link: { href: '#education', label: 'See education and courses' },
       },
       {
@@ -91,7 +91,7 @@ export const en: Content = {
         id: 'own',
         question: 'Do you have a project of your own?',
         answer:
-          'Yes, two, both in beta and built all by myself, from the API to the deploy. Fiz a Nota is a micro SaaS that issues service invoices for Brazilian sole proprietors and small businesses, with the app and the landing page live. Feito e Pago is a management system for small service businesses, where the customer approves the quote on their phone and the approval becomes a schedule, a service order and a sale.',
+          'Yes, two, both in production and built all by myself, from the API to the deploy. Fiz a Nota is a micro SaaS that issues service invoices for Brazilian sole proprietors and small businesses. Feito e Pago is a management system for small service businesses, where the customer approves the quote on their phone and the approval becomes a schedule, a service order and a sale.',
         link: { href: '#projects', label: 'See the projects' },
       },
       {
@@ -182,8 +182,8 @@ export const en: Content = {
         company: 'Midia Simples Intermediação de Negócios',
         role: 'PHP back-end developer',
         bullets: [
-          'Building web pages and systems.',
-          'Delivering under Kanban.',
+          'Building the ERP of Soma Cooperativa, used to manage its members, with Laravel on the back end and Vue.js on the front end.',
+          'Automated tests with PHPUnit, delivering under Kanban.',
         ],
         stack: [
           'PHP',
@@ -202,13 +202,13 @@ export const en: Content = {
         company: 'LIF Solutions / Grupo Sideral',
         role: 'PHP developer',
         bullets: [
-          'Building web pages and systems.',
+          'Helped build Central Caverna, a SaaS for productivity, focus and personal organization.',
           'Maintaining and extending features on WordPress and Bubble.io.',
         ],
         stack: ['PHP', 'Laravel', 'MySQL', 'JavaScript', 'jQuery', 'Docker', 'Git'],
       },
       {
-        period: 'Feb 2023 — Nov 2023',
+        period: 'Feb 2023 — Dec 2023',
         company: 'Universidade Estadual do Sudoeste da Bahia',
         role: 'Software development intern',
         bullets: [
@@ -222,15 +222,15 @@ export const en: Content = {
   skills: {
     heading: 'What I work with',
     groups: [
-      { label: 'Back-end', items: ['PHP', 'Laravel', 'Slim', 'Python', 'Laravel Horizon'] },
+      { label: 'Back-end', items: ['PHP', 'Laravel', 'Slim', 'Python', 'Node.js', 'Laravel Horizon'] },
       {
         label: 'Front-end',
         items: ['React.js', 'TypeScript', 'Inertia.js', 'Vue.js', 'JavaScript', 'jQuery', 'HTML', 'CSS', 'Tailwind CSS', 'Bootstrap'],
       },
       { label: 'Data', items: ['PostgreSQL', 'MySQL', 'Microsoft SQL Server', 'Redis'] },
       { label: 'Infrastructure', items: ['AWS (EC2, VPC, S3)', 'Docker', 'Nginx', 'GitHub Actions', 'Linux', 'WSL', 'Git'] },
-      { label: 'Quality', items: ['PHPUnit', 'Pest', 'PHPStan', 'Vitest'] },
-      { label: 'AI in development', items: ['Claude Code', 'Claude API', 'Skills and agents'] },
+      { label: 'Quality', items: ['PHPUnit', 'Pest', 'Playwright', 'PHPStan', 'Vitest'] },
+      { label: 'AI in development', items: ['Claude Code', 'Claude API', 'Skills and agents', 'MCP'] },
       { label: 'Ways of working', items: ['Scrum', 'Kanban'] },
       { label: 'Platforms', items: ['WordPress', 'Bubble.io'] },
     ],
@@ -241,7 +241,7 @@ export const en: Content = {
       {
         title: 'BSc in Information Systems',
         institution: 'Universidade Estadual do Sudoeste da Bahia (UESB)',
-        note: 'In progress',
+        note: 'In progress, expected Jun 2027',
       },
     ],
     languagesHeading: 'Languages',
@@ -255,7 +255,8 @@ export const en: Content = {
     items: [
       { title: 'Introduction to PHP', issuer: 'DIO', year: '2022' },
       { title: 'Advanced PHP Development', issuer: 'DIO', year: '2023' },
-      { title: 'IT Support', issuer: 'Google / Coursera', year: '2023' },
+      { title: 'Code Versioning with Git and GitHub', issuer: 'DIO', year: '2023' },
+      { title: 'System Administration and IT Infrastructure Services', issuer: 'Google / Coursera', year: '2024' },
       { title: 'PHP Online Course', issuer: 'Rocketseat', year: '2024' },
     ],
   },
@@ -273,7 +274,7 @@ export const en: Content = {
       {
         name: 'Fiz a Nota',
         summary:
-          'My micro SaaS, in beta, for issuing service invoices (NFS-e) for Brazilian sole proprietors and small businesses, integrated with the national issuing system. I built the API, the app and the landing page on my own, with A1 digital certificates, issuing, cancellation and replacement validated against the official environment, cash flow, subscriptions by PIX, card and bank slip, and a monthly summary written by AI, with the numbers calculated by the system and sensitive data masked. It runs on AWS, on EC2 instances inside its own VPC, with files on S3.',
+          'My micro SaaS for issuing service invoices (NFS-e) for Brazilian sole proprietors and small businesses, integrated with the national issuing system. I built the API, the app and the landing page on my own, with A1 digital certificates, issuing, cancellation and replacement validated against the official environment, cash flow, subscriptions by PIX, card and bank slip, and a monthly summary written by AI, with the numbers calculated by the system and sensitive data masked. It runs on AWS, on EC2 instances inside its own VPC, with files on S3.',
         stack: ['PHP', 'Laravel', 'PostgreSQL', 'React', 'TypeScript', 'Docker', 'AWS EC2', 'AWS VPC', 'AWS S3', 'Claude API'],
         liveUrl: 'https://fizanota.com.br',
         images: [
@@ -310,7 +311,7 @@ export const en: Content = {
       {
         name: 'Feito e Pago',
         summary:
-          'My second SaaS, in beta: a management system for small service businesses, from glass shops to repair services. The customer approves the quote on their phone, in a portal of their own, and the approval becomes a schedule, a service order and a sale, with inventory and finances built in. Four frontends (the company system, the customer portal, the admin panel and the website) on a multi-tenant API, with role-based permissions, recurring billing through AbacatePay, two-step verification and an audit trail of every action with sensitive data masked. Every screen is tested end to end on desktop and mobile. It runs on AWS, on EC2 behind Caddy, with daily backups to S3 and e-mail through SES.',
+          'My second SaaS: a management system for small service businesses, from glass shops to repair services. The customer approves the quote on their phone, in a portal of their own, and the approval becomes a schedule, a service order and a sale, with inventory and finances built in. Four frontends (the company system, the customer portal, the admin panel and the website) on a multi-tenant API, with role-based permissions, recurring billing through Asaas, two-step verification and an audit trail of every action with sensitive data masked. The API has over 1,000 automated tests, and every screen is tested end to end on desktop and mobile. It runs on AWS, on EC2 behind Caddy, with daily backups to S3 and e-mail through SES.',
         stack: ['PHP', 'Laravel', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Playwright', 'Docker', 'Caddy', 'AWS EC2', 'AWS S3', 'AWS SES'],
         liveUrl: 'https://feitoepago.com.br',
         images: [
