@@ -3,19 +3,19 @@ import type { Content } from './types'
 export const pt: Content = {
   meta: {
     htmlLang: 'pt-BR',
-    title: 'Carlos Elandro | Desenvolvedor de software',
+    title: 'Carlos Elandro | Desenvolvedor Full Stack',
     description:
-      'Desenvolvedor de software com foco em back-end, aberto a novas oportunidades. PHP, Laravel, React, PostgreSQL, Docker e AWS em sistemas web de produção, com IA no fluxo de desenvolvimento.',
+      'Desenvolvedor Full Stack com foco em back-end. PHP, Laravel, React, PostgreSQL, Docker e AWS em sistemas web de produção, com IA no fluxo de desenvolvimento.',
   },
   person: {
     name: 'Carlos Elandro Bastos Pereira',
-    role: 'Desenvolvedor de software',
+    role: 'Desenvolvedor Full Stack',
     focus: 'Foco em back-end',
     location: 'Jequié, Bahia',
     email: 'c.elandro.bp@gmail.com',
     phone: '(73) 98861-0735',
     phoneHref: 'tel:+5573988610735',
-    whatsapp: 'https://wa.me/5573988610735?text=Ol%C3%A1%2C%20Carlos%21%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade.',
+    whatsapp: 'https://wa.me/5573988610735?text=Ol%C3%A1%2C%20Carlos%21%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20com%20voc%C3%AA.',
     github: 'https://github.com/cebpereira',
     linkedin: 'https://www.linkedin.com/in/cebpereira/',
   },
@@ -34,10 +34,9 @@ export const pt: Content = {
   },
   hero: {
     greeting: [
-      'Oi! Eu sou o Carlos, desenvolvedor de software.',
+      'Oi! Eu sou o Carlos, desenvolvedor full stack.',
       'Meu forte é o back-end com PHP e Laravel, mas cuido do caminho todo, da interface em React ao deploy na AWS. Escolha uma pergunta aqui embaixo ou role a página para ver tudo.',
     ],
-    status: 'Aberto a novas oportunidades',
     prompt: 'Perguntas que costumam me fazer',
     typing: 'Carlos está digitando',
     restart: 'Recomeçar a conversa',
@@ -46,13 +45,6 @@ export const pt: Content = {
     whatsappLabel: 'Chamar no WhatsApp',
     visitorLabel: 'Você',
     questions: [
-      {
-        id: 'available',
-        question: 'Você está disponível?',
-        answer:
-          'Estou aberto a novas oportunidades, e o modelo de contratação a gente alinha na conversa. Se você tem uma vaga ou um projeto em mente, me chame pelo formulário no fim da página.',
-        link: { href: '#contact', label: 'Ir para o contato' },
-      },
       {
         id: 'what',
         question: 'O que você faz, em poucas palavras?',
@@ -78,7 +70,7 @@ export const pt: Content = {
         id: 'study',
         question: 'Qual a sua formação?',
         answer:
-          'Estou cursando Bacharelado em Sistemas de Informação na UESB. Falo português como língua nativa e tenho inglês básico.',
+          'Estou cursando Bacharelado em Sistemas de Informação na UESB, com conclusão prevista para junho de 2027. Falo português como língua nativa e tenho inglês básico.',
         link: { href: '#education', label: 'Ver formação e cursos' },
       },
       {
@@ -91,7 +83,7 @@ export const pt: Content = {
         id: 'own',
         question: 'Você tem algum projeto próprio?',
         answer:
-          'Tenho dois, ambos em beta e construídos sozinho, da API ao deploy. O Fiz a Nota é um micro SaaS de emissão de nota fiscal de serviço para MEI e pequenas empresas, com o app e a landing page no ar. O Feito e Pago é um sistema de gestão para pequenos negócios de serviço, em que o cliente aprova o orçamento pelo celular e a aprovação vira agenda, ordem de serviço e venda.',
+          'Tenho dois, ambos em produção e construídos sozinho, da API ao deploy. O Fiz a Nota é um micro SaaS de emissão de nota fiscal de serviço para MEI e pequenas empresas. O Feito e Pago é um sistema de gestão para pequenos negócios de serviço, em que o cliente aprova o orçamento pelo celular e a aprovação vira agenda, ordem de serviço e venda.',
         link: { href: '#projects', label: 'Ver os projetos' },
       },
       {
@@ -182,8 +174,8 @@ export const pt: Content = {
         company: 'Midia Simples Intermediação de Negócios',
         role: 'Desenvolvedor back-end PHP',
         bullets: [
-          'Desenvolvimento de páginas e sistemas web.',
-          'Entregas sob a metodologia ágil Kanban.',
+          'Desenvolvimento do ERP da Soma Cooperativa, voltado à gestão dos cooperados, com Laravel no back-end e Vue.js no front-end.',
+          'Testes automatizados com PHPUnit e entregas em fluxo Kanban.',
         ],
         stack: [
           'PHP',
@@ -202,13 +194,13 @@ export const pt: Content = {
         company: 'LIF Solutions / Grupo Sideral',
         role: 'Desenvolvedor PHP',
         bullets: [
-          'Desenvolvimento de páginas e sistemas web.',
+          'Participação na construção do Central Caverna, SaaS de produtividade, foco e organização pessoal.',
           'Manutenção e implementação de funcionalidades em WordPress e Bubble.io.',
         ],
         stack: ['PHP', 'Laravel', 'MySQL', 'JavaScript', 'jQuery', 'Docker', 'Git'],
       },
       {
-        period: 'fev 2023 — nov 2023',
+        period: 'fev 2023 — dez 2023',
         company: 'Universidade Estadual do Sudoeste da Bahia',
         role: 'Estagiário em desenvolvimento de software',
         bullets: [
@@ -222,15 +214,15 @@ export const pt: Content = {
   skills: {
     heading: 'Com o que trabalho',
     groups: [
-      { label: 'Back-end', items: ['PHP', 'Laravel', 'Slim', 'Python', 'Laravel Horizon'] },
+      { label: 'Back-end', items: ['PHP', 'Laravel', 'Slim', 'Python', 'Node.js', 'Laravel Horizon'] },
       {
         label: 'Front-end',
         items: ['React.js', 'TypeScript', 'Inertia.js', 'Vue.js', 'JavaScript', 'jQuery', 'HTML', 'CSS', 'Tailwind CSS', 'Bootstrap'],
       },
       { label: 'Dados', items: ['PostgreSQL', 'MySQL', 'Microsoft SQL Server', 'Redis'] },
       { label: 'Infraestrutura', items: ['AWS (EC2, VPC, S3)', 'Docker', 'Nginx', 'GitHub Actions', 'Linux', 'WSL', 'Git'] },
-      { label: 'Qualidade', items: ['PHPUnit', 'Pest', 'PHPStan', 'Vitest'] },
-      { label: 'IA no desenvolvimento', items: ['Claude Code', 'Claude API', 'Skills e agentes'] },
+      { label: 'Qualidade', items: ['PHPUnit', 'Pest', 'Playwright', 'PHPStan', 'Vitest'] },
+      { label: 'IA no desenvolvimento', items: ['Claude Code', 'Claude API', 'Skills e agentes', 'MCP'] },
       { label: 'Processos', items: ['Scrum', 'Kanban'] },
       { label: 'Plataformas', items: ['WordPress', 'Bubble.io'] },
     ],
@@ -241,7 +233,7 @@ export const pt: Content = {
       {
         title: 'Bacharelado em Sistemas de Informação',
         institution: 'Universidade Estadual do Sudoeste da Bahia (UESB)',
-        note: 'Em andamento',
+        note: 'Em andamento, previsão jun 2027',
       },
     ],
     languagesHeading: 'Idiomas',
@@ -255,7 +247,8 @@ export const pt: Content = {
     items: [
       { title: 'Introdução ao PHP', issuer: 'DIO', year: '2022' },
       { title: 'Desenvolvimento Avançado em PHP', issuer: 'DIO', year: '2023' },
-      { title: 'Suporte em TI', issuer: 'Google / Coursera', year: '2023' },
+      { title: 'Versionamento de Código com Git e GitHub', issuer: 'DIO', year: '2023' },
+      { title: 'Administração de Sistemas e Serviços de Infraestrutura de TI', issuer: 'Google / Coursera', year: '2024' },
       { title: 'Curso Online de PHP', issuer: 'Rocketseat', year: '2024' },
     ],
   },
@@ -273,7 +266,7 @@ export const pt: Content = {
       {
         name: 'Fiz a Nota',
         summary:
-          'Meu micro SaaS, em beta, para emissão de nota fiscal de serviço (NFS-e) para MEI e pequenas empresas do Simples Nacional, integrada ao emissor nacional. Construí sozinho a API, o app e a landing page, com certificado digital A1, emissão, cancelamento e substituição validados no ambiente oficial, fluxo de caixa, assinatura por PIX, cartão e boleto e um resumo mensal escrito por IA, com os números calculados pelo sistema e os dados sensíveis mascarados. Roda na AWS, em instâncias EC2 numa VPC própria e com arquivos no S3.',
+          'Meu micro SaaS para emissão de nota fiscal de serviço (NFS-e) para MEI e pequenas empresas do Simples Nacional, integrada ao emissor nacional. Construí sozinho a API, o app e a landing page, com certificado digital A1, emissão, cancelamento e substituição validados no ambiente oficial, fluxo de caixa, assinatura por PIX, cartão e boleto e um resumo mensal escrito por IA, com os números calculados pelo sistema e os dados sensíveis mascarados. Roda na AWS, em instâncias EC2 numa VPC própria e com arquivos no S3.',
         stack: ['PHP', 'Laravel', 'PostgreSQL', 'React', 'TypeScript', 'Docker', 'AWS EC2', 'AWS VPC', 'AWS S3', 'Claude API'],
         liveUrl: 'https://fizanota.com.br',
         images: [
@@ -310,7 +303,7 @@ export const pt: Content = {
       {
         name: 'Feito e Pago',
         summary:
-          'Meu segundo SaaS, em beta: um sistema de gestão para pequenos negócios de serviço, de vidraçarias a assistências técnicas. O cliente aprova o orçamento pelo celular, num portal próprio, e a aprovação vira agenda, ordem de serviço e venda, com estoque e financeiro integrados. São quatro frontends (sistema da empresa, portal do cliente, painel administrativo e site) sobre uma API multiempresa, com permissões por papel, assinatura recorrente pela AbacatePay, verificação em duas etapas e auditoria de cada ação com os dados sensíveis mascarados. Cada tela é testada de ponta a ponta no computador e no celular. Roda na AWS, em EC2 atrás do Caddy, com backup diário no S3 e e-mail pelo SES.',
+          'Meu segundo SaaS: um sistema de gestão para pequenos negócios de serviço, de vidraçarias a assistências técnicas. O cliente aprova o orçamento pelo celular, num portal próprio, e a aprovação vira agenda, ordem de serviço e venda, com estoque e financeiro integrados. São quatro frontends (sistema da empresa, portal do cliente, painel administrativo e site) sobre uma API multiempresa, com permissões por papel, assinatura recorrente pela Asaas, verificação em duas etapas e auditoria de cada ação com os dados sensíveis mascarados. A API tem mais de 1.000 testes automatizados, e cada tela é testada de ponta a ponta no computador e no celular. Roda na AWS, em EC2 atrás do Caddy, com backup diário no S3 e e-mail pelo SES.',
         stack: ['PHP', 'Laravel', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Playwright', 'Docker', 'Caddy', 'AWS EC2', 'AWS S3', 'AWS SES'],
         liveUrl: 'https://feitoepago.com.br',
         images: [

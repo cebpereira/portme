@@ -82,7 +82,6 @@ export interface Content {
   }
   hero: {
     greeting: string[]
-    status: string
     prompt: string
     typing: string
     restart: string
