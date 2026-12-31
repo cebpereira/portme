@@ -120,12 +120,8 @@ export function Hero() {
           <Avatar className="size-14" />
           <div>
             <h1 className="font-display text-xl leading-tight sm:text-2xl">{person.name}</h1>
-            <p className="flex items-center gap-2 text-sm text-muted-foreground">
-              <span className="relative flex size-2" aria-hidden="true">
-                <span className="absolute inset-0 animate-ping rounded-full bg-ok/60" />
-                <span className="relative size-2 rounded-full bg-ok" />
-              </span>
-              {hero.status}
+            <p className="text-sm text-muted-foreground">
+              {person.role}, {person.focus.toLowerCase()}
             </p>
           </div>
           <div className="flex w-full flex-col gap-2 sm:ml-auto sm:w-auto sm:flex-row sm:flex-wrap">

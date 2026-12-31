@@ -16,8 +16,7 @@ As perguntas e respostas ficam numa caixa de altura máxima (`min(26rem, 55vh)`)
 rolagem própria. A página não cresce a cada pergunta, e a caixa rola sozinha até a
 pergunta mais recente.
 
-O status do topo diz que Carlos está aberto a novas oportunidades, e o modelo de
-contratação fica para a conversa. Nenhum contratante atual aparece em destaque: a
+O topo mostra o cargo e o foco. Nenhum contratante atual aparece em destaque: a
 Rhopen e as outras empresas ficam só no histórico de experiência.
 
 ## Imagens
@@ -26,7 +25,8 @@ Rhopen e as outras empresas ficam só no histórico de experiência.
   nos balões das respostas.
 - `web/public/projects/fizanota-*.webp`: telas do Fiz a Nota capturadas no ambiente local,
   com a conta fictícia `ana.mei@dev.fizanota.test`. Nada de dado real.
-- `web/public/og-image.png`: preview dos links, 1200×630.
+- `web/public/og-image.png`: preview dos links, 1200×630. Fonte em
+  `~/identidade-visual/perfis/portfolio/og-image.html`.
 - `web/public/curriculo-carlos-elandro.pdf`: currículo para ATS, mantido por Carlos.
 
 ## Tokens
@@ -41,7 +41,7 @@ pessoa escolher.
 | `--brand` | `#10b981` | `#047857` | Verde Commit: balão do visitante, links, empresas. |
 | `--warm` | `#60a5fa` | `#2563eb` | Azul Cursor. Acento raro: foco, ponto de posição atual. |
 | `--warm-block` | `#60a5fa` | `#60a5fa` | Azul sobre o bloco de contato, que é escuro nos dois temas. |
-| `--ok` | `#34d399` | `#047857` | Verde do status de disponibilidade. |
+| `--ok` | `#34d399` | `#047857` | Verde de sucesso, na moldura das telas dos projetos. |
 | `--chip` | `#13261f` | `#d5f0e4` | Fundo dos tokens de stack. |
 | `--brand-block` | `#1f2933` | `#1f2933` | Grafite, fundo do bloco de contato. |
 

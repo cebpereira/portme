@@ -5,7 +5,7 @@ export const en: Content = {
     htmlLang: 'en',
     title: 'Carlos Elandro | Full Stack Developer',
     description:
-      'Full stack developer focused on the back end, open to new opportunities. PHP, Laravel, React, PostgreSQL, Docker and AWS in production web systems, with AI in the development workflow.',
+      'Full stack developer focused on the back end. PHP, Laravel, React, PostgreSQL, Docker and AWS in production web systems, with AI in the development workflow.',
   },
   person: {
     name: 'Carlos Elandro Bastos Pereira',
@@ -37,7 +37,6 @@ export const en: Content = {
       "Hi! I'm Carlos, a full stack developer.",
       'My strength is the back end with PHP and Laravel, but I take care of the whole path, from the React interface to the deploy on AWS. Pick a question below or scroll down to see everything.',
     ],
-    status: 'Open to new opportunities',
     prompt: 'Questions people often ask me',
     typing: 'Carlos is typing',
     restart: 'Start the conversation over',
@@ -46,13 +45,6 @@ export const en: Content = {
     whatsappLabel: 'Message on WhatsApp',
     visitorLabel: 'You',
     questions: [
-      {
-        id: 'available',
-        question: 'Are you available?',
-        answer:
-          'Yes. I am open to new opportunities, and we can work out the type of contract together. If you have a role or a project in mind, reach me through the form at the end of the page.',
-        link: { href: '#contact', label: 'Go to contact' },
-      },
       {
         id: 'what',
         question: 'What do you do, in a few words?',
