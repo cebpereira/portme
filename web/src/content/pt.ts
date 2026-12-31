@@ -15,7 +15,7 @@ export const pt: Content = {
     email: 'c.elandro.bp@gmail.com',
     phone: '(73) 98861-0735',
     phoneHref: 'tel:+5573988610735',
-    whatsapp: 'https://wa.me/5573988610735?text=Ol%C3%A1%2C%20Carlos%21%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade.',
+    whatsapp: 'https://wa.me/5573988610735?text=Ol%C3%A1%2C%20Carlos%21%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20com%20voc%C3%AA.',
     github: 'https://github.com/cebpereira',
     linkedin: 'https://www.linkedin.com/in/cebpereira/',
   },
